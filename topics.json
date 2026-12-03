@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:00:55.738Z",
+  "generatedAt": "2026-12-03T14:58:48.376Z",
   "sourceMode": "rss",
   "sources": [
     "CNX Software",
@@ -8,13 +8,40 @@
   ],
   "topics": [
     {
-      "title": "Radar sensing for privacy-friendly presence detection",
-      "source": "Industry Sensing",
-      "product": "Radar Sensor",
-      "score": 92,
+      "title": "$10 SPI2HDMI module lets you connect microcontroller boards to HDMI monitors and TVs",
+      "source": "CNX Software",
+      "date": "2026-12-03",
+      "product": "BLE Module",
+      "score": 93,
       "formats": [
-        "Short Video",
         "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "Sipeed’s SPI2HDMI is a tiny GOWIN GW1NSR FPGA module that allows any microcontroller with SPI to connect to an HDMI monitor or TV for under $10. The SPI part is compatible with the ILI9341 display controller commands, so you can use your existing SPI driver...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "$10 SPI2HDMI module lets you connect microcontroller boards to HDMI monitors and TVs\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/03/10-spi2hdmi-module-lets-you-connect-microcontrollers-to-hdmi-monitors-and-tvs/"
+    },
+    {
+      "title": "WCH-based Miniware TS1C cordless soldering station gets open-source firmware, web-based simulator",
+      "source": "CNX Software",
+      "date": "2026-12-03",
+      "product": "BLE Module",
+      "score": 88,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material",
+        "Short Video",
         "Carousel"
       ],
       "platforms": [
@@ -24,25 +51,24 @@
         "YouTube"
       ],
       "tags": [
-        "Radar",
-        "Presence Detection",
-        "Smart Sensing"
+        "BLE",
+        "Bluetooth",
+        "Positioning"
       ],
-      "value": "Useful for explaining camera-free sensing in elderly care, bathrooms, bedrooms, security, and automation scenarios.",
-      "summary": "Radar content is strongest when it starts from the user problem: reliable presence detection without a camera.",
-      "hook": "Not every sensing solution needs a camera.",
-      "post": "Radar sensing can be explained through practical spaces: bathroom, bedroom, entryway, or care facility. Start with the pain point, then explain why camera-free sensing matters.",
-      "url": "",
-      "date": "2026-12-03"
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "Miniware TS1C is a cordless soldering station using Bluetooth connectivity between the supercapacitor soldering iron and a station, both based on a WCH CH579M Cortex-M0 BLE microcontroller. Vlad Zaytsev decided to rewrite “the bad firmware of Miniware’s...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "WCH-based Miniware TS1C cordless soldering station gets open-source firmware, web-based simulator\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/03/wch-based-miniware-ts1c-cordless-soldering-station-gets-open-source-firmware-web-based-simulator/"
     },
     {
-      "title": "LoRaWAN solution content worth tracking",
-      "source": "RAKwireless",
-      "product": "LoRa Module",
-      "score": 95,
+      "title": "Mekotronics R52 – A compact Rockchip RK3572 embedded Arm PC with 30-pole GPIO terminal block",
+      "source": "CNX Software",
+      "date": "2026-12-03",
+      "product": "BLE Module",
+      "score": 88,
       "formats": [
         "LinkedIn Post",
-        "Carousel",
         "Sales Material"
       ],
       "platforms": [
@@ -50,52 +76,103 @@
         "Facebook"
       ],
       "tags": [
-        "LoRa",
-        "LoRaWAN",
-        "Gateway"
+        "BLE",
+        "Bluetooth",
+        "Positioning"
       ],
-      "value": "Useful for explaining complete LoRaWAN solutions to B2B users, including modules, gateways, sensor nodes, and cloud workflows.",
-      "summary": "Track how LoRaWAN brands turn hardware into complete deployment stories.",
-      "hook": "Some IoT projects need years of battery life, not more bandwidth.",
-      "post": "A strong LoRaWAN post should not only mention module specs. It should show the full deployment chain: sensor node, gateway, cloud, and the business problem it solves.",
-      "url": "https://www.linkedin.com/company/rakwireless/",
-      "date": "2026-12-03"
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "Mekotronics R52 Arm PC is powered by a Rockchip RK3572 octa-core Cortex-A73/A55 “HMI” SoC designed for digital signage, edge computing, and other AIoT applications. The embedded system features up to 8GB of RAM, 64GB eMMC flash, a 4K-capable HDMI 2.1 video...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Mekotronics R52 – A compact Rockchip RK3572 embedded Arm PC with 30-pole GPIO terminal block\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/03/mekotronics-r52-a-compact-rockchip-rk3572-embedded-arm-pc-with-30-pole-gpio-terminal-block/"
     },
     {
-      "title": "ESP32 developer ecosystem angle",
-      "source": "Espressif Systems",
-      "product": "ESP32 Module",
-      "score": 96,
+      "title": "Altera and WNC unveil FPGA-based massive MIMO radio for AI-RAN and 6G research with NVIDIA",
+      "source": "IoT Now",
+      "date": "2026-12-03",
+      "product": "BLE Module",
+      "score": 80,
       "formats": [
         "LinkedIn Post",
-        "Carousel",
-        "Short Video"
+        "Sales Material"
       ],
       "platforms": [
         "LinkedIn",
-        "Facebook",
-        "YouTube"
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "Altera and WNC unveil a 32T32R massive MIMO O-RU on Agilex 7 FPGAs, linked to NVIDIA computing, for AI-RAN and 6G research on live radio data. The post Altera and WNC unveil FPGA-based massive MIMO radio for AI-RAN and 6G research with NVIDIA appeared first...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Altera and WNC unveil FPGA-based massive MIMO radio for AI-RAN and 6G research with NVIDIA\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
+      "url": "https://iot-now.com/2026/12/03/159640-altera-wnc-fpga-massive-mimo-radio-ai-ran-6g-nvidia/"
+    },
+    {
+      "title": "AI changes the way open-source projects operate due to security and high submission volumes",
+      "source": "CNX Software",
+      "date": "2026-12-02",
+      "product": "ESP32 Module",
+      "score": 90,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
       ],
       "tags": [
         "ESP32",
         "Embedded Development",
         "Smart Device"
       ],
-      "value": "Useful for explaining how ESP32 modules support smart devices, control panels, gateways, and rapid prototyping.",
-      "summary": "ESP32 ecosystem content is useful when it turns chip capability into developer workflows and visible demos.",
+      "value": "Useful for turning current industry news into content about embedded control, smart devices, fast prototyping, and connected product development.",
+      "summary": "Artificial intelligence is dramatically changing how we operate, including open-source projects that can’t keep up with the volume of pull requests submitted and the number of security vulnerabilities AI discovers and fixes. I’ve noticed some have already...",
       "hook": "A small module can shape the whole connected product experience.",
-      "post": "ESP32 content works best when it connects the module to a real device workflow: connectivity, control, UI, sensing, and deployment.",
-      "url": "https://www.linkedin.com/company/espressif-systems",
-      "date": "2026-12-03"
+      "post": "AI changes the way open-source projects operate due to security and high submission volumes\n\nThis is a useful signal for IoT brands and product teams watching ESP32 Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/02/ai-changes-the-way-open-source-projects-operate-due-to-security-and-high-submission-volumes/"
     },
     {
-      "title": "Matter and smart-home compatibility story",
-      "source": "Home Assistant",
-      "product": "WiFi Module",
-      "score": 94,
+      "title": "TNY-360 V2 – An ESP32-S3 quadruped robot with 200Hz closed-loop control and modified MG996R servos",
+      "source": "CNX Software",
+      "date": "2026-12-02",
+      "product": "BLE Module",
+      "score": 88,
       "formats": [
         "LinkedIn Post",
-        "Carousel",
+        "Sales Material",
+        "Short Video",
+        "Carousel"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook",
+        "TikTok",
+        "YouTube"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "TNY Robotics has developed the TNY-360 V2, an open-source hardware, ESP32-S3-powered, 3D-printable quadruped robot dog. It uses twelve modified MG996R servomotors with analog position feedback, a 200Hz motion control loop, and a modular PCB architecture for...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "TNY-360 V2 – An ESP32-S3 quadruped robot with 200Hz closed-loop control and modified MG996R servos\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/02/tny-360-an-esp32-s3-quadruped-robot-with-200hz-closed-loop-control-and-modified-mg996r-servos/"
+    },
+    {
+      "title": "Windows 10/11 Arm on Rockchip RK3576 boards with open UEFI firmware, GPU and NPU drivers, MaskROM installer",
+      "source": "CNX Software",
+      "date": "2026-12-02",
+      "product": "BLE Module",
+      "score": 88,
+      "formats": [
+        "LinkedIn Post",
         "Sales Material"
       ],
       "platforms": [
@@ -103,16 +180,15 @@
         "Facebook"
       ],
       "tags": [
-        "Matter",
-        "Smart Home",
-        "Interoperability"
+        "BLE",
+        "Bluetooth",
+        "Positioning"
       ],
-      "value": "Useful for smart-home customers who care about compatibility, certification readiness, and faster product development.",
-      "summary": "Smart-home module content should explain compatibility and integration value, not only wireless specs.",
-      "hook": "Smart home buyers are no longer asking only for connectivity. They want compatibility.",
-      "post": "For smart-home devices, wireless modules become more valuable when they reduce integration risk and help products fit into existing ecosystems.",
-      "url": "https://www.home-assistant.io/",
-      "date": "2026-12-03"
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "After working on reverse-engineering the NPU on the Rockchip RK3576, Jiaxing Hu (Ga Hing Woo) has now brought up Windows 10/11 on Arm on the Rockchip RK3576 with open-source UEFI firmware (EDK2), GPU and NPU drivers, and a web interface to flash the UEFI...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Windows 10/11 Arm on Rockchip RK3576 boards with open UEFI firmware, GPU and NPU drivers, MaskROM installer\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/02/windows-10-11-arm-on-rockchip-rk3576-boards-with-open-uefi-firmware-gpu-and-npu-drivers-maskrom-installer/"
     },
     {
       "title": "Robustel introduces LG5120 Building Edge Controller: Powered by Niagara",
@@ -167,6 +243,85 @@
       "hook": "Bluetooth is moving beyond basic connectivity.",
       "post": "IoT Now Contract Win List – November 2026\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
       "url": "https://iot-now.com/2026/12/02/159632-iot-now-contract-win-list-november-2026/"
+    },
+    {
+      "title": "SONOFF launches Pro CT (PRO-3PCT120) three-phase Wi-Fi power meter",
+      "source": "CNX Software",
+      "date": "2026-12-01",
+      "product": "WiFi Module",
+      "score": 98,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "WiFi",
+        "Smart Home",
+        "Wireless Module"
+      ],
+      "value": "Useful for turning current industry news into content about smart home devices, gateways, control panels, and Wi-Fi connected IoT products.",
+      "summary": "SONOFF has finally launched its first three-phase Wi-Fi smart power meter: the Pro CT (PRO-3PCT120), equipped with three 120A current transformers (CTs). That means people with a three-phase, four-wire installation can now use one device instead of three...",
+      "hook": "Wi-Fi modules are still evolving for real IoT deployment needs.",
+      "post": "SONOFF launches Pro CT (PRO-3PCT120) three-phase Wi-Fi power meter\n\nThis is a useful signal for IoT brands and product teams watching WiFi Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/01/sonoff-launches-pro-ct-pro-3pct120-three-phase-wi-fi-power-meter/"
+    },
+    {
+      "title": "GEEKOM A5 2027 Edition review – Part 3: Ubuntu 26.04 on an AMD Ryzen 7 7730U mini PC",
+      "source": "CNX Software",
+      "date": "2026-12-01",
+      "product": "WiFi Module",
+      "score": 88,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "WiFi",
+        "Smart Home",
+        "Wireless Module"
+      ],
+      "value": "Useful for turning current industry news into content about smart home devices, gateways, control panels, and Wi-Fi connected IoT products.",
+      "summary": "After checking out the GEEKOM A5 2027 Edition hardware with an unboxing and a teardown in the first part of the review, we tested the AMD Ryzen 7 7730U mini PC on Windows 11 in the second part. We’ve now had time to test it with Ubuntu 26.04, so we’ll report...",
+      "hook": "Wi-Fi modules are still evolving for real IoT deployment needs.",
+      "post": "GEEKOM A5 2027 Edition review – Part 3: Ubuntu 26.04 on an AMD Ryzen 7 7730U mini PC\n\nThis is a useful signal for IoT brands and product teams watching WiFi Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/01/geekom-a5-2027-edition-review-part-3-ubuntu-26-04-on-an-amd-ryzen-7-7730u-mini-pc/"
+    },
+    {
+      "title": "Geniatech APC3588-V2 Edge AI Box combines Rockchip RK3588 SoC and RK1828 LLM accelerator card",
+      "source": "CNX Software",
+      "date": "2026-12-01",
+      "product": "BLE Module",
+      "score": 88,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material",
+        "Short Video",
+        "Carousel"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook",
+        "TikTok",
+        "YouTube"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "Geniatech APC3588-V2 is a Rockchip RK3588-powered “Edge AI computing box” also equipped with a Rockchip RK1828 accelerator card, delivering up to 20 TOPS of AI computing power for LLM workloads. The embedded system ships with up to 32GB DDR and 256GB eMMC...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Geniatech APC3588-V2 Edge AI Box combines Rockchip RK3588 SoC and RK1828 LLM accelerator card\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/01/geniatech-apc3588-v2-edge-ai-box-combines-rockchip-rk3588-soc-and-rk1828-llm-accelerator-card/"
     },
     {
       "title": "Quectel and Canonical partner to accelerate IoT development",
@@ -244,6 +399,56 @@
       "url": "https://iot-now.com/2026/12/01/159144-motorsport-physical-ai-connectivity-smart-mobility-podcast/"
     },
     {
+      "title": "SBC OS releases – Armbian 26.11, DietPi v10.9 , and Plaid Pi Plus 7.0",
+      "source": "CNX Software",
+      "date": "2026-11-30",
+      "product": "ESP32 Module",
+      "score": 94,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "ESP32",
+        "Embedded Development",
+        "Smart Device"
+      ],
+      "value": "Useful for turning current industry news into content about embedded control, smart devices, fast prototyping, and connected product development.",
+      "summary": "SBC vendor images are not always up to the task, but there are projects like Armbian, DietPi, or even board-specific images like Plaid Pi Plus that can provide a better experience. The most popular option is probably Armbian, which provides Debian- and...",
+      "hook": "A small module can shape the whole connected product experience.",
+      "post": "SBC OS releases – Armbian 26.11, DietPi v10.9 , and Plaid Pi Plus 7.0\n\nThis is a useful signal for IoT brands and product teams watching ESP32 Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/11/30/sbc-os-releases-armbian-26-11-dietpi-v10-9-and-plaid-pi-plus-7-0/"
+    },
+    {
+      "title": "Radxa Dragon Q8B Review – A Qualcomm Snapdragon 8cx Gen 3 SBC tested with Armbian Ubuntu 26.04",
+      "source": "CNX Software",
+      "date": "2026-11-30",
+      "product": "Cellular IoT Module",
+      "score": 88,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "NB-IoT",
+        "Cat.1",
+        "Cellular IoT"
+      ],
+      "value": "Useful for turning current industry news into content about remote monitoring, logistics, global coverage, and wide-area connected devices.",
+      "summary": "I’ve had the Radxa Dragon Q8B on my desk for a few months, and I finally had time to review the Qualcomm Snapdragon 8cx Gen 3 single board computer. So I’ll report my experience in this article with an unboxing, Armbian Ubuntu 26.04 installation to an SSD,...",
+      "hook": "Wide-area IoT starts with the right connectivity choice.",
+      "post": "Radxa Dragon Q8B Review – A Qualcomm Snapdragon 8cx Gen 3 SBC tested with Armbian Ubuntu 26.04\n\nThis is a useful signal for IoT brands and product teams watching Cellular IoT Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/11/30/radxa-dragon-q8b-review-a-qualcomm-snapdragon-8cx-gen-3-sbc-tested-with-armbian-ubuntu-26-04/"
+    },
+    {
       "title": "Milesight introduces HVAC control solutions for European building retrofits",
       "source": "IoT Now",
       "date": "2026-11-30",
@@ -267,6 +472,31 @@
       "hook": "Bluetooth is moving beyond basic connectivity.",
       "post": "Milesight introduces HVAC control solutions for European building retrofits\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
       "url": "https://iot-now.com/2026/11/30/159570-milesight-hvac-control-solutions-european-building-retrofits/"
+    },
+    {
+      "title": "pico6502 board replaces MOS 6502 DIP processor with RP2350B MCU, adds virtual storage and networking via ESP32-S3",
+      "source": "CNX Software",
+      "date": "2026-11-30",
+      "product": "BLE Module",
+      "score": 85,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "The pico6502 is a Raspberry Pi RP2350B and ESP32-S3-based emulator board that plugs directly into a 40-pin CPU socket of vintage computers like the BBC Micro and Apple I and emulates the original 6502 DIP-40 processor. The RP2350B uses its PIO state machines...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "pico6502 board replaces MOS 6502 DIP processor with RP2350B MCU, adds virtual storage and networking via ESP32-S3\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/11/30/pico6502-board-replaces-mos-6502-dip-processor-with-rp2350b-mcu-adds-virtual-storage-and-networking-via-esp32-s3/"
     },
     {
       "title": "Satellite IoT for fleets: Why cellular alone leaves gaps and what to do about it",
@@ -392,31 +622,6 @@
       "hook": "Bluetooth is moving beyond basic connectivity.",
       "post": "Siemens advances its automation portfolio towards AI-powered, autonomous production\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
       "url": "https://iot-now.com/2026/11/26/159532-siemens-automation-portfolio-ai-powered-autonomous-production/"
-    },
-    {
-      "title": "Vodafone activates resilient integrated terrestrial and satellite connectivity at new Earth-space station",
-      "source": "IoT Now",
-      "date": "2026-11-25",
-      "product": "BLE Module",
-      "score": 80,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "Vodafone and AST SpaceMobile switch on an Earth-space station at the Málaga Satellite Centre for R&D into integrated terrestrial and LEO satellite services. The post Vodafone activates resilient integrated terrestrial and satellite connectivity at new...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Vodafone activates resilient integrated terrestrial and satellite connectivity at new Earth-space station\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
-      "url": "https://iot-now.com/2026/11/25/159514-vodafone-ast-spacemobile-earth-space-station-malaga/"
     }
   ]
 }
