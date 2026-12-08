@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T01:51:10.526Z",
+  "generatedAt": "2026-12-08T11:49:07.322Z",
   "sourceMode": "rss",
   "sources": [
     "CNX Software",
@@ -8,66 +8,13 @@
   ],
   "topics": [
     {
-      "title": "LoRaWAN solution content worth tracking",
-      "source": "RAKwireless",
-      "product": "LoRa Module",
-      "score": 95,
-      "formats": [
-        "LinkedIn Post",
-        "Carousel",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "LoRa",
-        "LoRaWAN",
-        "Gateway"
-      ],
-      "value": "Useful for explaining complete LoRaWAN solutions to B2B users, including modules, gateways, sensor nodes, and cloud workflows.",
-      "summary": "Track how LoRaWAN brands turn hardware into complete deployment stories.",
-      "hook": "Some IoT projects need years of battery life, not more bandwidth.",
-      "post": "A strong LoRaWAN post should not only mention module specs. It should show the full deployment chain: sensor node, gateway, cloud, and the business problem it solves.",
-      "url": "https://www.linkedin.com/company/rakwireless/",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "ESP32 developer ecosystem angle",
-      "source": "Espressif Systems",
-      "product": "ESP32 Module",
-      "score": 96,
-      "formats": [
-        "LinkedIn Post",
-        "Carousel",
-        "Short Video"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook",
-        "YouTube"
-      ],
-      "tags": [
-        "ESP32",
-        "Embedded Development",
-        "Smart Device"
-      ],
-      "value": "Useful for explaining how ESP32 modules support smart devices, control panels, gateways, and rapid prototyping.",
-      "summary": "ESP32 ecosystem content is useful when it turns chip capability into developer workflows and visible demos.",
-      "hook": "A small module can shape the whole connected product experience.",
-      "post": "ESP32 content works best when it connects the module to a real device workflow: connectivity, control, UI, sensing, and deployment.",
-      "url": "https://www.linkedin.com/company/espressif-systems",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "Matter and smart-home compatibility story",
-      "source": "Home Assistant",
+      "title": "Qualcomm IPQ9670 or IPQ5210 embedded networking boards target Wi-Fi 8 applications, feature 10GbE and 2.5GbE RJ45 ports",
+      "source": "CNX Software",
+      "date": "2026-12-08",
       "product": "WiFi Module",
       "score": 94,
       "formats": [
         "LinkedIn Post",
-        "Carousel",
         "Sales Material"
       ],
       "platforms": [
@@ -75,44 +22,65 @@
         "Facebook"
       ],
       "tags": [
-        "Matter",
+        "WiFi",
         "Smart Home",
-        "Interoperability"
+        "Wireless Module"
       ],
-      "value": "Useful for smart-home customers who care about compatibility, certification readiness, and faster product development.",
-      "summary": "Smart-home module content should explain compatibility and integration value, not only wireless specs.",
-      "hook": "Smart home buyers are no longer asking only for connectivity. They want compatibility.",
-      "post": "For smart-home devices, wireless modules become more valuable when they reduce integration risk and help products fit into existing ecosystems.",
-      "url": "https://www.home-assistant.io/",
-      "date": "2026-12-08"
+      "value": "Useful for turning current industry news into content about smart home devices, gateways, control panels, and Wi-Fi connected IoT products.",
+      "summary": "Compex Systems has launched two Wi-Fi 8 reference design boards with one or two 10GbE ports and four or five 2.5GbE ports, plus two M.2 Key-E PCIe Gen3 sockets for Wi-Fi 8 modules. The AP.JU01.1 embedded board is based on the Qualcomm IPQ9670 penta-core...",
+      "hook": "Wi-Fi modules are still evolving for real IoT deployment needs.",
+      "post": "Qualcomm IPQ9670 or IPQ5210 embedded networking boards target Wi-Fi 8 applications, feature 10GbE and 2.5GbE RJ45 ports\n\nThis is a useful signal for IoT brands and product teams watching WiFi Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/08/qualcomm-ipq9670-or-ipq5210-embedded-networking-boards-target-wi-fi-8-applications-feature-10gbe-and-2-5gbe-rj45-ports/"
     },
     {
-      "title": "Radar sensing for privacy-friendly presence detection",
-      "source": "Industry Sensing",
-      "product": "Radar Sensor",
-      "score": 92,
+      "title": "GIGABYTE Wildcat Lake mini PC supports up to 96GB DDR5 SO-DIMM memory, M.2 UFS module, features Realtek RTL9151 2.5GbE controller",
+      "source": "CNX Software",
+      "date": "2026-12-08",
+      "product": "Cellular IoT Module",
+      "score": 88,
       "formats": [
-        "Short Video",
         "LinkedIn Post",
-        "Carousel"
+        "Sales Material"
       ],
       "platforms": [
         "LinkedIn",
-        "Facebook",
-        "TikTok",
-        "YouTube"
+        "Facebook"
       ],
       "tags": [
-        "Radar",
-        "Presence Detection",
-        "Smart Sensing"
+        "NB-IoT",
+        "Cat.1",
+        "Cellular IoT"
       ],
-      "value": "Useful for explaining camera-free sensing in elderly care, bathrooms, bedrooms, security, and automation scenarios.",
-      "summary": "Radar content is strongest when it starts from the user problem: reliable presence detection without a camera.",
-      "hook": "Not every sensing solution needs a camera.",
-      "post": "Radar sensing can be explained through practical spaces: bathroom, bedroom, entryway, or care facility. Start with the pain point, then explain why camera-free sensing matters.",
-      "url": "",
-      "date": "2026-12-08"
+      "value": "Useful for turning current industry news into content about remote monitoring, logistics, global coverage, and wide-area connected devices.",
+      "summary": "GIGABYTE’s latest family of BRIX mini PCs is based on Intel Core Series 3 “Wildcat Lake” processors and includes the GB-BRC7-350 (Core 7 350), GB-BRC5-320 (Core 5 320), and GB-BRC3-304 (Core 3 304). I would have said that it was yet another Wildcat Lake mini...",
+      "hook": "Wide-area IoT starts with the right connectivity choice.",
+      "post": "GIGABYTE Wildcat Lake mini PC supports up to 96GB DDR5 SO-DIMM memory, M.2 UFS module, features Realtek RTL9151 2.5GbE controller\n\nThis is a useful signal for IoT brands and product teams watching Cellular IoT Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/08/gigabyte-wildcat-lake-mini-pc-supports-up-to-96gb-ddr5-so-dimm-memory-m-2-ufs-module-features-realtek-rtl9151-2-5gbe-controller/"
+    },
+    {
+      "title": "HiSilicon Hi3403V100 4K AI vision SoC offers Cortex-A55 cores, 10.4 TOPS of AI performance, motor control block",
+      "source": "CNX Software",
+      "date": "2026-12-08",
+      "product": "BLE Module",
+      "score": 88,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "The HiSilicon Hi3403V100 is a quad-core Cortex-A55 processor designed for 4K AI Vision applications such as smart cameras and drones, with 10.4 TOPS of AI performance and a motor control block for PTZ and autofocus. The chip also integrates a 4Kp60...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "HiSilicon Hi3403V100 4K AI vision SoC offers Cortex-A55 cores, 10.4 TOPS of AI performance, motor control block\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/08/hisilicon-hi3403v100-4k-ai-vision-soc-offers-cortex-a55-cores-10-4-tops-of-ai-performance-motor-control-block/"
     },
     {
       "title": "Purism Librem 5 v2 RISC-V Linux smartphone features RVA23-compliant SpacemiT K3 SoC (Crowdfunding)",
@@ -163,7 +131,7 @@
         "Positioning"
       ],
       "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "A passenger vehicle stays in service for 12.8 years, and a smart meter for 15. The connectivity contracts behind them usually run for three to five. If your products are … Continued The post Visibility, Security and Simple Localisation: Scaling IoT Across...",
+      "summary": "A passenger vehicle stays in service for 12.8 years, and a smart meter for 15. The connectivity contracts behind them usually run for three to five. OPEN PDF IN BROWSER … Continued The post Visibility, Security and Simple Localisation: Scaling IoT Across APAC...",
       "hook": "Bluetooth is moving beyond basic connectivity.",
       "post": "Visibility, Security and Simple Localisation: Scaling IoT Across APAC\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
       "url": "https://iot-now.com/2026/12/07/159501-visibility-security-and-simple-localisation-scaling-iot-across-apac/"
@@ -459,60 +427,6 @@
       "url": "https://www.cnx-software.com/2026/12/03/10-spi2hdmi-module-lets-you-connect-microcontrollers-to-hdmi-monitors-and-tvs/"
     },
     {
-      "title": "WCH-based Miniware TS1C cordless soldering station gets open-source firmware, web-based simulator",
-      "source": "CNX Software",
-      "date": "2026-12-03",
-      "product": "BLE Module",
-      "score": 88,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material",
-        "Short Video",
-        "Carousel"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook",
-        "TikTok",
-        "YouTube"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "Miniware TS1C is a cordless soldering station using Bluetooth connectivity between the supercapacitor soldering iron and a station, both based on a WCH CH579M Cortex-M0 BLE microcontroller. Vlad Zaytsev decided to rewrite “the bad firmware of Miniware’s...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "WCH-based Miniware TS1C cordless soldering station gets open-source firmware, web-based simulator\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/12/03/wch-based-miniware-ts1c-cordless-soldering-station-gets-open-source-firmware-web-based-simulator/"
-    },
-    {
-      "title": "Mekotronics R52 – A compact Rockchip RK3572 embedded Arm PC with 30-pole GPIO terminal block",
-      "source": "CNX Software",
-      "date": "2026-12-03",
-      "product": "BLE Module",
-      "score": 88,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "Mekotronics R52 Arm PC is powered by a Rockchip RK3572 octa-core Cortex-A73/A55 “HMI” SoC designed for digital signage, edge computing, and other AIoT applications. The embedded system features up to 8GB of RAM, 64GB eMMC flash, a 4K-capable HDMI 2.1 video...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Mekotronics R52 – A compact Rockchip RK3572 embedded Arm PC with 30-pole GPIO terminal block\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/12/03/mekotronics-r52-a-compact-rockchip-rk3572-embedded-arm-pc-with-30-pole-gpio-terminal-block/"
-    },
-    {
       "title": "Altera and WNC unveil FPGA-based massive MIMO radio for AI-RAN and 6G research with NVIDIA",
       "source": "IoT Now",
       "date": "2026-12-03",
@@ -536,35 +450,6 @@
       "hook": "Bluetooth is moving beyond basic connectivity.",
       "post": "Altera and WNC unveil FPGA-based massive MIMO radio for AI-RAN and 6G research with NVIDIA\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
       "url": "https://iot-now.com/2026/12/03/159640-altera-wnc-fpga-massive-mimo-radio-ai-ran-6g-nvidia/"
-    },
-    {
-      "title": "TNY-360 V2 – An ESP32-S3 quadruped robot with 200Hz closed-loop control and modified MG996R servos",
-      "source": "CNX Software",
-      "date": "2026-12-02",
-      "product": "BLE Module",
-      "score": 88,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material",
-        "Short Video",
-        "Carousel"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook",
-        "TikTok",
-        "YouTube"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "TNY Robotics has developed the TNY-360 V2, an open-source hardware, ESP32-S3-powered, 3D-printable quadruped robot dog. It uses twelve modified MG996R servomotors with analog position feedback, a 200Hz motion control loop, and a modular PCB architecture for...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "TNY-360 V2 – An ESP32-S3 quadruped robot with 200Hz closed-loop control and modified MG996R servos\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/12/02/tny-360-an-esp32-s3-quadruped-robot-with-200hz-closed-loop-control-and-modified-mg996r-servos/"
     },
     {
       "title": "Robustel introduces LG5120 Building Edge Controller: Powered by Niagara",
@@ -644,6 +529,106 @@
       "hook": "Bluetooth is moving beyond basic connectivity.",
       "post": "Quectel and Canonical partner to accelerate IoT development\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
       "url": "https://iot-now.com/2026/12/01/159605-quectel-canonical-odm-partner-programme-ubuntu-iot/"
+    },
+    {
+      "title": "An ODM is your ideal partner for EU CRA compliance",
+      "source": "IoT Now",
+      "date": "2026-12-01",
+      "product": "BLE Module",
+      "score": 84,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "If you sell connected products in the EU, another challenge has been added to your already-extensive go-to-market list. The EU Cyber Resilience Act (CRA) will change how you manage cybersecurity … Continued The post An ODM is your ideal partner for EU CRA...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "An ODM is your ideal partner for EU CRA compliance\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
+      "url": "https://iot-now.com/2026/12/01/159599-an-odm-is-your-ideal-partner-for-eu-cra-compliance/"
+    },
+    {
+      "title": "Podcast: Racing with Intelligence: Physical AI in Motorsport",
+      "source": "IoT Now",
+      "date": "2026-12-01",
+      "product": "BLE Module",
+      "score": 80,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "Explore how motorsport is shaping physical AI, 5G connectivity and smart mobility with GSMA's Barbara Pareglio, Eric Ernst and host Jim Morrish. The post Podcast: Racing with Intelligence: Physical AI in Motorsport appeared first on IoT Now News - How to run...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Podcast: Racing with Intelligence: Physical AI in Motorsport\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
+      "url": "https://iot-now.com/2026/12/01/159144-motorsport-physical-ai-connectivity-smart-mobility-podcast/"
+    },
+    {
+      "title": "Satellite IoT for fleets: Why cellular alone leaves gaps and what to do about it",
+      "source": "IoT Now",
+      "date": "2026-11-30",
+      "product": "BLE Module",
+      "score": 85,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "Transport and logistics companies depend more and more on real-time visibility. Trailers, containers and refrigerated loads are tracked from depot to destination and customers expect live updates at every stage. … Continued The post Satellite IoT for fleets:...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Satellite IoT for fleets: Why cellular alone leaves gaps and what to do about it\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
+      "url": "https://iot-now.com/2026/11/30/159581-satellite-iot-for-fleets-why-cellular-alone-leaves-gaps-and-what-to-do-about-it/"
+    },
+    {
+      "title": "IoT Now Magazine Q4 2026",
+      "source": "IoT Now",
+      "date": "2026-11-30",
+      "product": "BLE Module",
+      "score": 80,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "In this issue of IoT Now we’re celebrating the 2026 IoT Global Awards Winners, looking ahead to events season and, like everyone else, trying to scope the impact of physical … Continued The post IoT Now Magazine Q4 2026 appeared first on IoT Now News - How to...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "IoT Now Magazine Q4 2026\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
+      "url": "https://iot-now.com/2026/11/30/159522-iot-now-magazine-q4-2026/"
     }
   ]
 }
