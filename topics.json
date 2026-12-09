@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T12:39:44.259Z",
+  "generatedAt": "2026-12-09T20:44:09.509Z",
   "sourceMode": "rss",
   "sources": [
     "CNX Software",
@@ -7,6 +7,113 @@
     "IoT Tech News"
   ],
   "topics": [
+    {
+      "title": "Matter and smart-home compatibility story",
+      "source": "Home Assistant",
+      "product": "WiFi Module",
+      "score": 94,
+      "formats": [
+        "LinkedIn Post",
+        "Carousel",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "Matter",
+        "Smart Home",
+        "Interoperability"
+      ],
+      "value": "Useful for smart-home customers who care about compatibility, certification readiness, and faster product development.",
+      "summary": "Smart-home module content should explain compatibility and integration value, not only wireless specs.",
+      "hook": "Smart home buyers are no longer asking only for connectivity. They want compatibility.",
+      "post": "For smart-home devices, wireless modules become more valuable when they reduce integration risk and help products fit into existing ecosystems.",
+      "url": "https://www.home-assistant.io/",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Radar sensing for privacy-friendly presence detection",
+      "source": "Industry Sensing",
+      "product": "Radar Sensor",
+      "score": 92,
+      "formats": [
+        "Short Video",
+        "LinkedIn Post",
+        "Carousel"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook",
+        "TikTok",
+        "YouTube"
+      ],
+      "tags": [
+        "Radar",
+        "Presence Detection",
+        "Smart Sensing"
+      ],
+      "value": "Useful for explaining camera-free sensing in elderly care, bathrooms, bedrooms, security, and automation scenarios.",
+      "summary": "Radar content is strongest when it starts from the user problem: reliable presence detection without a camera.",
+      "hook": "Not every sensing solution needs a camera.",
+      "post": "Radar sensing can be explained through practical spaces: bathroom, bedroom, entryway, or care facility. Start with the pain point, then explain why camera-free sensing matters.",
+      "url": "",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "LoRaWAN solution content worth tracking",
+      "source": "RAKwireless",
+      "product": "LoRa Module",
+      "score": 95,
+      "formats": [
+        "LinkedIn Post",
+        "Carousel",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "LoRa",
+        "LoRaWAN",
+        "Gateway"
+      ],
+      "value": "Useful for explaining complete LoRaWAN solutions to B2B users, including modules, gateways, sensor nodes, and cloud workflows.",
+      "summary": "Track how LoRaWAN brands turn hardware into complete deployment stories.",
+      "hook": "Some IoT projects need years of battery life, not more bandwidth.",
+      "post": "A strong LoRaWAN post should not only mention module specs. It should show the full deployment chain: sensor node, gateway, cloud, and the business problem it solves.",
+      "url": "https://www.linkedin.com/company/rakwireless/",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "ESP32 developer ecosystem angle",
+      "source": "Espressif Systems",
+      "product": "ESP32 Module",
+      "score": 96,
+      "formats": [
+        "LinkedIn Post",
+        "Carousel",
+        "Short Video"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook",
+        "YouTube"
+      ],
+      "tags": [
+        "ESP32",
+        "Embedded Development",
+        "Smart Device"
+      ],
+      "value": "Useful for explaining how ESP32 modules support smart devices, control panels, gateways, and rapid prototyping.",
+      "summary": "ESP32 ecosystem content is useful when it turns chip capability into developer workflows and visible demos.",
+      "hook": "A small module can shape the whole connected product experience.",
+      "post": "ESP32 content works best when it connects the module to a real device workflow: connectivity, control, UI, sensing, and deployment.",
+      "url": "https://www.linkedin.com/company/espressif-systems",
+      "date": "2026-12-10"
+    },
     {
       "title": "SECO SOM-SMARC-Dragonwing-IQ8 – A SMARC 2.2-compliant Qualcomm QCS8275 system-on-module",
       "source": "CNX Software",
@@ -86,6 +193,60 @@
       "hook": "Some IoT projects need years of battery life, not more bandwidth.",
       "post": "New LoRaWAN gateway certification programme to promote greater trust across the IoT ecosystem\n\nThis is a useful signal for IoT brands and product teams watching LoRa Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
       "url": "https://iot-now.com/2026/12/09/159733-lorawan-gateway-certification-programme-lora-alliance/"
+    },
+    {
+      "title": "Elecrow ThinkNode M8 – An nRF52840 LoRa/Meshtastic smartwatch with a 1.54-inch E-Ink display and GPS",
+      "source": "CNX Software",
+      "date": "2026-12-09",
+      "product": "LoRa Module",
+      "score": 93,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material",
+        "Short Video",
+        "Carousel"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook",
+        "TikTok",
+        "YouTube"
+      ],
+      "tags": [
+        "LoRa",
+        "LPWAN",
+        "Smart City"
+      ],
+      "value": "Useful for turning current industry news into content about smart city, utility metering, asset tracking, and low-power wide-area IoT scenarios.",
+      "summary": "Elecrow has introduced the ThinkNode M8, an nRF52840-based Meshtastic smartwatch with a 1.54-inch E-Ink display, a Semtech SX1262 LoRa transceiver, built-in GPS, and a 900mAh rechargeable battery. The wearable device is designed for off-grid messaging,...",
+      "hook": "Some IoT projects need years of battery life, not more bandwidth.",
+      "post": "Elecrow ThinkNode M8 – An nRF52840 LoRa/Meshtastic smartwatch with a 1.54-inch E-Ink display and GPS\n\nThis is a useful signal for IoT brands and product teams watching LoRa Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/10/elecrow-thinknode-m8-an-nrf52840-lora-meshtastic-smartwatch-with-a-1-54-inch-e-ink-display-and-gps/"
+    },
+    {
+      "title": "Efinix Titanium Edge Ti125 FPGA development kit targets Vision and Edge AI applications",
+      "source": "CNX Software",
+      "date": "2026-12-09",
+      "product": "ESP32 Module",
+      "score": 88,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "ESP32",
+        "Embedded Development",
+        "Smart Device"
+      ],
+      "value": "Useful for turning current industry news into content about embedded control, smart devices, fast prototyping, and connected product development.",
+      "summary": "Efinix’s Titanium Edge Ti125 F225 development kit is designed to help developers evaluate and prototype FPGA-based embedded vision and edge AI applications. Based on the new Titanium Ti125 FPGA introduced last July, the kit features two high-speed MIPI...",
+      "hook": "A small module can shape the whole connected product experience.",
+      "post": "Efinix Titanium Edge Ti125 FPGA development kit targets Vision and Edge AI applications\n\nThis is a useful signal for IoT brands and product teams watching ESP32 Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/09/efinix-titanium-edge-ti125-fpga-development-kit-targets-vision-and-edge-ai-applications/"
     },
     {
       "title": "Qualcomm IPQ9670 or IPQ5210 embedded networking boards target Wi-Fi 8 applications, feature 10GbE and 2.5GbE RJ45 ports",
@@ -457,56 +618,6 @@
       "url": "https://www.cnx-software.com/2026/12/05/m5stack-corep4x-an-esp32-p4x-iot-controller-with-a-2-64-inch-touchscreen-ethernet-and-optional-wifi-6/"
     },
     {
-      "title": "Allwinner V883 SoC features five RISC-V cores and a 4 TOPS NPU for industrial 4K AI vision applications",
-      "source": "CNX Software",
-      "date": "2026-12-04",
-      "product": "ESP32 Module",
-      "score": 93,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "ESP32",
-        "Embedded Development",
-        "Smart Device"
-      ],
-      "value": "Useful for turning current industry news into content about embedded control, smart devices, fast prototyping, and connected product development.",
-      "summary": "Allwinner V883 is an industrial vision SoC comprised of five RISC-V cores (four 64-bit application cores at 1.8GHz, one MCU core at 600 MHz). It supports up to 4K video encoding and decoding, and features a 4 TOPS NPU. The company says the V883 can be...",
-      "hook": "A small module can shape the whole connected product experience.",
-      "post": "Allwinner V883 SoC features five RISC-V cores and a 4 TOPS NPU for industrial 4K AI vision applications\n\nThis is a useful signal for IoT brands and product teams watching ESP32 Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/12/04/allwinner-v883-soc-features-five-risc-v-cores-and-a-4-tops-npu-for-industrial-4k-ai-vision-applications/"
-    },
-    {
-      "title": "BetterSPICE – An open-source circuit editor and simulator with MCU code support",
-      "source": "CNX Software",
-      "date": "2026-12-04",
-      "product": "BLE Module",
-      "score": 80,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "BetterSPICE is an open-source circuit simulator working natively on Windows, Linux, and macOS, and a web-based version is also available. The way it works is that you build the circuit in the drag-and-drop user interface, write the code for the...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "BetterSPICE – An open-source circuit editor and simulator with MCU code support\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/12/04/betterspice-an-open-source-circuit-editor-and-simulator-with-mcu-code-support/"
-    },
-    {
       "title": "Altera and WNC unveil FPGA-based massive MIMO radio for AI-RAN and 6G research with NVIDIA",
       "source": "IoT Now",
       "date": "2026-12-03",
@@ -530,110 +641,6 @@
       "hook": "Bluetooth is moving beyond basic connectivity.",
       "post": "Altera and WNC unveil FPGA-based massive MIMO radio for AI-RAN and 6G research with NVIDIA\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
       "url": "https://iot-now.com/2026/12/03/159640-altera-wnc-fpga-massive-mimo-radio-ai-ran-6g-nvidia/"
-    },
-    {
-      "title": "Robustel introduces LG5120 Building Edge Controller: Powered by Niagara",
-      "source": "IoT Now",
-      "date": "2026-12-02",
-      "product": "LoRa Module",
-      "score": 80,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material",
-        "Short Video",
-        "Carousel"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook",
-        "TikTok",
-        "YouTube"
-      ],
-      "tags": [
-        "LoRa",
-        "LPWAN",
-        "Smart City"
-      ],
-      "value": "Useful for turning current industry news into content about smart city, utility metering, asset tracking, and low-power wide-area IoT scenarios.",
-      "summary": "Robustel's LG5120 Building Edge Controller gains Powered by Niagara status, combining Niagara 4 Station, LoRaWAN and 4G/LTE to simplify building retrofits. The post Robustel introduces LG5120 Building Edge Controller: Powered by Niagara appeared first on IoT...",
-      "hook": "Some IoT projects need years of battery life, not more bandwidth.",
-      "post": "Robustel introduces LG5120 Building Edge Controller: Powered by Niagara\n\nThis is a useful signal for IoT brands and product teams watching LoRa Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
-      "url": "https://iot-now.com/2026/12/02/159636-robustel-lg5120-building-edge-controller-powered-by-niagara/"
-    },
-    {
-      "title": "IoT Now Contract Win List – November 2026",
-      "source": "IoT Now",
-      "date": "2026-12-02",
-      "product": "BLE Module",
-      "score": 80,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "The IoT Now Contract Win List for November 2026 shows the Internet of Things contracts placed worldwide and reported in the last months. Get the inside track on who’s winning what … Continued The post IoT Now Contract Win List – November 2026 appeared first...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "IoT Now Contract Win List – November 2026\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
-      "url": "https://iot-now.com/2026/12/02/159632-iot-now-contract-win-list-november-2026/"
-    },
-    {
-      "title": "Quectel and Canonical partner to accelerate IoT development",
-      "source": "IoT Now",
-      "date": "2026-12-01",
-      "product": "BLE Module",
-      "score": 88,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "Quectel joins Canonical's ODM partner programme, offering optimised Ubuntu images and Ubuntu Pro on its smart modules for secure, CRA-ready IoT development. The post Quectel and Canonical partner to accelerate IoT development appeared first on IoT Now News -...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Quectel and Canonical partner to accelerate IoT development\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
-      "url": "https://iot-now.com/2026/12/01/159605-quectel-canonical-odm-partner-programme-ubuntu-iot/"
-    },
-    {
-      "title": "An ODM is your ideal partner for EU CRA compliance",
-      "source": "IoT Now",
-      "date": "2026-12-01",
-      "product": "BLE Module",
-      "score": 84,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "If you sell connected products in the EU, another challenge has been added to your already-extensive go-to-market list. The EU Cyber Resilience Act (CRA) will change how you manage cybersecurity … Continued The post An ODM is your ideal partner for EU CRA...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "An ODM is your ideal partner for EU CRA compliance\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
-      "url": "https://iot-now.com/2026/12/01/159599-an-odm-is-your-ideal-partner-for-eu-cra-compliance/"
     }
   ]
 }
