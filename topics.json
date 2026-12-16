@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T05:52:16.494Z",
+  "generatedAt": "2026-12-16T12:18:36.236Z",
   "sourceMode": "rss",
   "sources": [
     "CNX Software",
@@ -7,6 +7,31 @@
     "IoT Tech News"
   ],
   "topics": [
+    {
+      "title": "OnLogic fanless Wildcat Lake hardware: Helix HX430 industrial PC, Tacton TC300 panel PC",
+      "source": "CNX Software",
+      "date": "2026-12-16",
+      "product": "BLE Module",
+      "score": 93,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "OnLogic has introduced the Helix HX430 fanless industrial PC and the Tacton TC300 fanless all-in-one industrial panel PC, both of which are built around Intel Core Series 3 “Wildcat Lake” processors and can be configured with the penta-core Core 3 304 up to...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "OnLogic fanless Wildcat Lake hardware: Helix HX430 industrial PC, Tacton TC300 panel PC\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/16/onlogic-fanless-wildcat-lake-hardware-helix-hx430-industrial-pc-tacton-tc300-panel-pc/"
+    },
     {
       "title": "RPINOW implements the ESP-NOW protocol on Raspberry Pi SBCs (with a Wi-Fi module)",
       "source": "CNX Software",
@@ -35,6 +60,59 @@
       "hook": "Bluetooth is moving beyond basic connectivity.",
       "post": "RPINOW implements the ESP-NOW protocol on Raspberry Pi SBCs (with a Wi-Fi module)\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
       "url": "https://www.cnx-software.com/2026/12/16/rpinow-esp-now-raspberry-pi/"
+    },
+    {
+      "title": "Smart Manufacturing, Physical AI and Connectivity: Matt Hatton in Conversation with Jo Gilbert",
+      "source": "IoT Now",
+      "date": "2026-12-16",
+      "product": "BLE Module",
+      "score": 85,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material",
+        "Short Video"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook",
+        "TikTok",
+        "YouTube"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "How can manufacturers choose the right connectivity to support their smart factory ambitions? In this conversation, Matt Hatton, Founding Partner of Transforma Insights, speaks with Jo Gilbert, Technical Director and … Continued The post Smart Manufacturing,...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Smart Manufacturing, Physical AI and Connectivity: Matt Hatton in Conversation with Jo Gilbert\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
+      "url": "https://iot-now.com/2026/12/16/159827-smart-manufacturing-physical-ai-and-connectivity-matt-hatton-in-conversation-with-jo-gilbert/"
+    },
+    {
+      "title": "POND IoT introduces SGP.32 support, bringing greater freedom and control to global IoT deployments",
+      "source": "IoT Now",
+      "date": "2026-12-16",
+      "product": "BLE Module",
+      "score": 80,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "POND IoT adds GSMA SGP.32 support, letting businesses remotely add, switch and manage eSIM profiles across 900+ carrier networks for global IoT deployments. The post POND IoT introduces SGP.32 support, bringing greater freedom and control to global IoT...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "POND IoT introduces SGP.32 support, bringing greater freedom and control to global IoT deployments\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
+      "url": "https://iot-now.com/2026/12/16/159846-pond-iot-sgp32-support-global-iot-deployments/"
     },
     {
       "title": "Sonocotta HiFi-ESP32-Input audio capture board turns analog audio input into a network stream for Home Assistant’s Sendspin",
@@ -296,6 +374,31 @@
       "url": "https://iot-now.com/2026/12/14/159787-physical-ai-is-the-next-wave-of-iot-now-the-network-is-part-of-the-machine/"
     },
     {
+      "title": "Non-Terrestrial Networks (NTN): the new enabler for narrowband IoT",
+      "source": "IoT Now",
+      "date": "2026-12-14",
+      "product": "BLE Module",
+      "score": 80,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "At the end of 2025, only 0.3% of public network IoT connections ran over satellite. OPEN PDF IN BROWSER The demand was there. Satellite stayed niche because of cost and … Continued The post Non-Terrestrial Networks (NTN): the new enabler for narrowband IoT...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Non-Terrestrial Networks (NTN): the new enabler for narrowband IoT\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
+      "url": "https://iot-now.com/2026/12/14/159768-non-terrestrial-networks-ntn-the-new-enabler-for-narrowband-iot/"
+    },
+    {
       "title": "Meta Muse Charm – A Snapdragon Wear Elite-powered pocket AI assistant with 5G RedCap cellular connectivity",
       "source": "CNX Software",
       "date": "2026-12-13",
@@ -348,31 +451,6 @@
       "hook": "Bluetooth is moving beyond basic connectivity.",
       "post": "UP WCL Review – A Wildcat Lake credit card-sized, industrial SBC tested with Ubuntu 26.04\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
       "url": "https://www.cnx-software.com/2026/12/12/up-wcl-review-a-wildcat-lake-credit-card-sized-industrial-sbc-tested-with-ubuntu-26-04/"
-    },
-    {
-      "title": "$2,599 AMD Spartan UltraScale+ FPGA SCU200 Evaluation Kit targets post-quantum security, industrial automation, medical equipment, and more",
-      "source": "CNX Software",
-      "date": "2026-12-11",
-      "product": "BLE Module",
-      "score": 95,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "AMD Spartan UltraScale+ FPGA SCU200 Evaluation Kit is now available with advanced I/Os, low-power operation, high-speed transceivers, integrated LPDDR4X/5/5X memory controllers, and hard IP (e.g., PCIe Gen4). We previously noted the existence of the...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "$2,599 AMD Spartan UltraScale+ FPGA SCU200 Evaluation Kit targets post-quantum security, industrial automation, medical equipment, and more\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/12/11/2599-amd-spartan-ultrascale-fpga-scu200-evaluation-kit-targets-post-quantum-security-industrial-automation-medical-equipment-and-more/"
     },
     {
       "title": "Flolive launches A Network Beyond: A new brand built for Physical AI",
@@ -556,81 +634,6 @@
       "hook": "Bluetooth is moving beyond basic connectivity.",
       "post": "Satyajit Sinha on the Smart Manufacturing Unpacked resource\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
       "url": "https://iot-now.com/2026/12/07/159650-satyajit-sinha-on-the-smart-manufacturing-unpacked-resource/"
-    },
-    {
-      "title": "Marc Einstein and Vijay Tailor explore the value of connected manufacturing",
-      "source": "IoT Now",
-      "date": "2026-12-07",
-      "product": "BLE Module",
-      "score": 80,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "In this video, Marc Einstein, Research Director at Counterpoint Research, and Vijay Tailor, Technical Manager, Manufacturing and Production at the GSMA, explore the GSMA’s interactive Smart Manufacturing Unpacked resource. The … Continued The post Marc...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Marc Einstein and Vijay Tailor explore the value of connected manufacturing\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
-      "url": "https://iot-now.com/2026/12/07/159653-marc-einstein-and-vijay-tailor-explore-the-value-of-connected-manufacturing/"
-    },
-    {
-      "title": "Physical AI in Smart Mobility: From the Cloud to Physical Intelligence",
-      "source": "IoT Now",
-      "date": "2026-12-07",
-      "product": "BLE Module",
-      "score": 80,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "Autonomous buses, inspection drones, warehouse robots and connected vehicles need AI that can perceive, decide and act in the physical world, often without waiting on a round trip to a … Continued The post Physical AI in Smart Mobility: From the Cloud to...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Physical AI in Smart Mobility: From the Cloud to Physical Intelligence\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
-      "url": "https://iot-now.com/2026/12/07/159663-physical-ai-in-smart-mobility-from-the-cloud-to-physical-intelligence/"
-    },
-    {
-      "title": "Nokia and NVIDIA validate AI-RAN for real-world Physical AI applications with T-Mobile",
-      "source": "IoT Now",
-      "date": "2026-12-07",
-      "product": "BLE Module",
-      "score": 80,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "Nokia, NVIDIA and T-Mobile run Physical AI applications on AI-RAN at Dignity Health Sports Park, with Vaidio Vision AI and Serve Robotics robots. The post Nokia and NVIDIA validate AI-RAN for real-world Physical AI applications with T-Mobile appeared first on...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Nokia and NVIDIA validate AI-RAN for real-world Physical AI applications with T-Mobile\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
-      "url": "https://iot-now.com/2026/12/07/159660-nokia-nvidia-ai-ran-physical-ai-t-mobile/"
     }
   ]
 }
