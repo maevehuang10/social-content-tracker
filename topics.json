@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T07:10:43.047Z",
+  "generatedAt": "2026-12-21T14:58:52.955Z",
   "sourceMode": "rss",
   "sources": [
     "CNX Software",
@@ -7,6 +7,56 @@
     "IoT Tech News"
   ],
   "topics": [
+    {
+      "title": "Linux 7.4 release – Main changes, Arm, RISC-V, and MIPS architectures",
+      "source": "CNX Software",
+      "date": "2026-12-21",
+      "product": "BLE Module",
+      "score": 94,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "Linus Torvalds has just announced the release of Linux 7.4 on the Linux Kernel Mailing List (LKML). If history is any guide, it is likely to become the next LTS kernel. Released about two months ago, Linux 7.3 improved VRAM management for low-end GPUs,...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Linux 7.4 release – Main changes, Arm, RISC-V, and MIPS architectures\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/21/linux-7-4-release-main-changes-arm-risc-v-and-mips-architectures/"
+    },
+    {
+      "title": "reComputer J6015 – A compact NVIDIA Jetson Thor T5000 edge AI box for robotics and physical AI",
+      "source": "CNX Software",
+      "date": "2026-12-21",
+      "product": "Cellular IoT Module",
+      "score": 93,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "NB-IoT",
+        "Cat.1",
+        "Cellular IoT"
+      ],
+      "value": "Useful for turning current industry news into content about remote monitoring, logistics, global coverage, and wide-area connected devices.",
+      "summary": "Seeed Studio reComputer J6015 is a compact edge AI box powered by an NVIDIA Jetson Thor T5000 module delivering up to 2070 TFLOPS of computing power and designed for robotics applications. The embedded system is equipped with a 1 TB industrial-grade M.2 SSD,...",
+      "hook": "Wide-area IoT starts with the right connectivity choice.",
+      "post": "reComputer J6015 – A compact NVIDIA Jetson Thor T5000 edge AI box for robotics and physical AI\n\nThis is a useful signal for IoT brands and product teams watching Cellular IoT Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/21/recomputer-j6015-a-compact-nvidia-jetson-thor-t5000-edge-ai-box-for-robotics-and-physical-ai/"
+    },
     {
       "title": "Mini Pupper 4 – A 12-DoF robot dog with ESP32-S3, Arduino UNO Q, or Raspberry Pi 5 (Crowdfunding)",
       "source": "CNX Software",
@@ -281,35 +331,6 @@
       "url": "https://iot-now.com/2026/12/17/159873-nordic-nrf93m1-nrf91m1-smart-modem-modules-mass-production/"
     },
     {
-      "title": "Using Bluetooth HDT for live video streaming",
-      "source": "CNX Software",
-      "date": "2026-12-17",
-      "product": "BLE Module",
-      "score": 86,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material",
-        "Short Video",
-        "Carousel"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook",
-        "TikTok",
-        "YouTube"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "Bluetooth has traditionally been used for audio streaming due to its limited bitrate. However, with Bluetooth HDT (High Data Throughput) introduced in Bluetooth 7.0, it’s now possible to perform live video streaming thanks to the higher 7.5 Mbps bitrate. At...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Using Bluetooth HDT for live video streaming\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/12/17/bluetooth-hdt-live-video-streaming/"
-    },
-    {
       "title": "KAMRUI G2 PRO (AMD Ryzen 9 270) AI mini PC review – Part 1: Specs, unboxing, teardown, and first boot",
       "source": "CNX Software",
       "date": "2026-12-17",
@@ -337,35 +358,6 @@
       "hook": "Bluetooth is moving beyond basic connectivity.",
       "post": "KAMRUI G2 PRO (AMD Ryzen 9 270) AI mini PC review – Part 1: Specs, unboxing, teardown, and first boot\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
       "url": "https://www.cnx-software.com/2026/12/17/kamrui-g2-pro-amd-ryzen-9-270-ai-mini-pc-review-part-1-specs-unboxing-teardown-and-first-boot/"
-    },
-    {
-      "title": "Tweed by Thread Group sub-GHz wireless standard targets commercial and industrial environments",
-      "source": "CNX Software",
-      "date": "2026-12-16",
-      "product": "WiFi Module",
-      "score": 98,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material",
-        "Short Video",
-        "Carousel"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook",
-        "TikTok",
-        "YouTube"
-      ],
-      "tags": [
-        "WiFi",
-        "Smart Home",
-        "Wireless Module"
-      ],
-      "value": "Useful for turning current industry news into content about smart home devices, gateways, control panels, and Wi-Fi connected IoT products.",
-      "summary": "Tweed by Thread Group is an upcoming open sub-GHz wireless standard that brings secure, low-power, low-latency, IP-based mesh networking to commercial and industrial applications with greater range and wall penetration capability than 2.4 GHz Thread. It...",
-      "hook": "Wi-Fi modules are still evolving for real IoT deployment needs.",
-      "post": "Tweed by Thread Group sub-GHz wireless standard targets commercial and industrial environments\n\nThis is a useful signal for IoT brands and product teams watching WiFi Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/12/16/tweed-by-thread-group-sub-ghz-wireless-standard-targets-commercial-and-industrial-environments/"
     },
     {
       "title": "Smart Manufacturing, Physical AI and Connectivity: Matt Hatton in Conversation with Jo Gilbert",
