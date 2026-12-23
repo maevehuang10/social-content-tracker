@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T07:09:48.055Z",
+  "generatedAt": "2026-12-23T13:37:17.047Z",
   "sourceMode": "rss",
   "sources": [
     "CNX Software",
@@ -7,6 +7,35 @@
     "IoT Tech News"
   ],
   "topics": [
+    {
+      "title": "Waveshare ESP32-P4-WIFI6-DB board gains dual-band WiFi 6, ships with optional touch display, camera, and speaker",
+      "source": "CNX Software",
+      "date": "2026-12-23",
+      "product": "BLE Module",
+      "score": 88,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material",
+        "Short Video",
+        "Carousel"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook",
+        "TikTok",
+        "YouTube"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "Waveshare ESP32-P4-WIFI6-DB is an upgrade to the earlier ESP32-P4-WIFI6 board, replacing an ESP32-C6 module with an ESP32-C5 module offering dual-band WiFi 6, Bluetooth 5.0 LE, and 802.15.4 (Zigbee/Thread) connectivity. The board also features an ESP32-P4X...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Waveshare ESP32-P4-WIFI6-DB board gains dual-band WiFi 6, ships with optional touch display, camera, and speaker\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
+      "url": "https://www.cnx-software.com/2026/12/23/waveshare-esp32-p4-wifi6-db-board-gains-dual-band-wifi-6-ships-with-optional-touch-display-camera-and-speaker/"
+    },
     {
       "title": "CMRX – An open-source RTOS with automatic memory protection for Arm Cortex-M and RISC-V microcontrollers",
       "source": "CNX Software",
@@ -327,35 +356,6 @@
       "hook": "Bluetooth is moving beyond basic connectivity.",
       "post": "SpotPear RPi CM0 to PI3B – A Raspberry Pi CM0-based SBC in Raspberry Pi 3B form factor\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
       "url": "https://www.cnx-software.com/2026/12/18/spotpear-rpi-cm0-to-pi3b-a-raspberry-pi-cm0-based-sbc-in-raspberry-pi-3b-form-factor/"
-    },
-    {
-      "title": "M5Stamp Stamp-C6 – A tiny ESP32-C6 USB-C IoT board with 8MB flash, up to 18x GPIO pins, battery support",
-      "source": "CNX Software",
-      "date": "2026-12-18",
-      "product": "BLE Module",
-      "score": 86,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material",
-        "Short Video",
-        "Carousel"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook",
-        "TikTok",
-        "YouTube"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "M5Stack Stamp-C6, also known as the M5StampC6, is an ultra-compact (18 x 17.6 mm) wireless IoT USB-C board based on the Espressif ESP32-C6 RISC-V microcontroller with 2.4 GHz WiFi 6, Bluetooth LE, and 802.15.4 (Zigbee/Thread) connectivity. We just wrote about...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "M5Stamp Stamp-C6 – A tiny ESP32-C6 USB-C IoT board with 8MB flash, up to 18x GPIO pins, battery support\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/12/18/m5stamp-stamp-c6-a-tiny-esp32-c6-usb-c-iot-board-with-8mb-flash-up-to-18x-gpio-pins-battery-support/"
     },
     {
       "title": "Nordic nRF93M1 and nRF91M1 smart modem modules now in mass production",
