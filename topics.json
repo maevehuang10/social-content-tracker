@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T18:56:25.236Z",
+  "generatedAt": "2026-12-24T07:20:46.737Z",
   "sourceMode": "rss",
   "sources": [
     "CNX Software",
@@ -115,147 +115,6 @@
       "date": "2026-12-24"
     },
     {
-      "title": "LILYGO T-Deck Max – A BlackBerry-like handheld with ESP32-S3, LoRa, e-paper touchscreen, and 4G LTE support",
-      "source": "CNX Software",
-      "date": "2026-12-23",
-      "product": "LoRa Module",
-      "score": 88,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material",
-        "Short Video",
-        "Carousel"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook",
-        "TikTok",
-        "YouTube"
-      ],
-      "tags": [
-        "LoRa",
-        "LPWAN",
-        "Smart City"
-      ],
-      "value": "Useful for turning current industry news into content about smart city, utility metering, asset tracking, and low-power wide-area IoT scenarios.",
-      "summary": "The LILYGO T-Deck Max is an ESP32-S3-based LoRa messenger with a 3.1-inch front-lit e-paper touchscreen, a BlackBerry-like QWERTY keyboard, and an SX1262 LoRa transceiver. The device also features a GPS module, a SIMCom A7682E 4G LTE Cat 1 modem, an ES8311...",
-      "hook": "Some IoT projects need years of battery life, not more bandwidth.",
-      "post": "LILYGO T-Deck Max – A BlackBerry-like handheld with ESP32-S3, LoRa, e-paper touchscreen, and 4G LTE support\n\nThis is a useful signal for IoT brands and product teams watching LoRa Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/12/23/lilygo-t-deck-max-a-blackberry-like-handheld-with-esp32-s3-lora-e-paper-touchscreen-and-4g-lte-support/"
-    },
-    {
-      "title": "Waveshare ESP32-P4-WIFI6-DB board gains dual-band WiFi 6, ships with optional touch display, camera, and speaker",
-      "source": "CNX Software",
-      "date": "2026-12-23",
-      "product": "BLE Module",
-      "score": 88,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material",
-        "Short Video",
-        "Carousel"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook",
-        "TikTok",
-        "YouTube"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "Waveshare ESP32-P4-WIFI6-DB is an upgrade to the earlier ESP32-P4-WIFI6 board, replacing an ESP32-C6 module with an ESP32-C5 module offering dual-band WiFi 6, Bluetooth 5.0 LE, and 802.15.4 (Zigbee/Thread) connectivity. The board also features an ESP32-P4X...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Waveshare ESP32-P4-WIFI6-DB board gains dual-band WiFi 6, ships with optional touch display, camera, and speaker\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/12/23/waveshare-esp32-p4-wifi6-db-board-gains-dual-band-wifi-6-ships-with-optional-touch-display-camera-and-speaker/"
-    },
-    {
-      "title": "CMRX – An open-source RTOS with automatic memory protection for Arm Cortex-M and RISC-V microcontrollers",
-      "source": "CNX Software",
-      "date": "2026-12-23",
-      "product": "ESP32 Module",
-      "score": 88,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "ESP32",
-        "Embedded Development",
-        "Smart Device"
-      ],
-      "value": "Useful for turning current industry news into content about embedded control, smart devices, fast prototyping, and connected product development.",
-      "summary": "CMRX is an open-source real-time operating system (RTOS) designed for 32-bit Arm Cortex-M and RISC-V microcontrollers without a Memory Management Unit (MMU). It uses a microkernel architecture and hardware-based memory protection through Arm’s Memory...",
-      "hook": "A small module can shape the whole connected product experience.",
-      "post": "CMRX – An open-source RTOS with automatic memory protection for Arm Cortex-M and RISC-V microcontrollers\n\nThis is a useful signal for IoT brands and product teams watching ESP32 Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/12/23/cmrx-an-open-source-rtos-with-automatic-memory-protection-for-arm-cortex-m-and-risc-v-microcontrollers/"
-    },
-    {
-      "title": "FeatherS31[D] – An ESP32-S31 board in Adafruit Feather form factor",
-      "source": "CNX Software",
-      "date": "2026-12-23",
-      "product": "BLE Module",
-      "score": 80,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material",
-        "Short Video",
-        "Carousel"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook",
-        "TikTok",
-        "YouTube"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "UnexpectedMaker’s FeatherS31[D] is an ESP32-S31 development board in the Adafruit Feather form factor that supports 2.4GHz Wi-Fi 6, Bluetooth 5.4 Classic + LE, and 802.15.4 (Thread 1.4 and Zigbee 3.0) for IoT applications. The board features an ESP32-S31NRV16...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "FeatherS31[D] – An ESP32-S31 board in Adafruit Feather form factor\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/12/23/feathers31d-an-esp32-s31-board-in-adafruit-feather-form-factor/"
-    },
-    {
-      "title": "System76 Meerkat Core Linux mini PC gets Intel Core 3 304 Wildcat Lake processor, dual 2.5GbE, and WiFi 7",
-      "source": "CNX Software",
-      "date": "2026-12-22",
-      "product": "BLE Module",
-      "score": 94,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material",
-        "Short Video",
-        "Carousel"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook",
-        "TikTok",
-        "YouTube"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "System76 has updated its Meerkat line with the MeerkatCore (meer11-c), a Linux mini PC with an Intel Core 3 304 “Wildcat Lake” penta-core processor. Compared to the previous-generation Meerkat, which required an optional expansion module for a second 2.5GbE...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "System76 Meerkat Core Linux mini PC gets Intel Core 3 304 Wildcat Lake processor, dual 2.5GbE, and WiFi 7\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/12/22/system76-meerkat-core-linux-mini-pc-gets-intel-core-3-304-wildcat-lake-processor-dual-2-5gbe-and-wifi-7/"
-    },
-    {
       "title": "Silicon Labs and Antmicro enable virtual hardware to accelerate software development, network testing and AI agent workflows",
       "source": "IoT Now",
       "date": "2026-12-22",
@@ -279,190 +138,6 @@
       "hook": "Bluetooth is moving beyond basic connectivity.",
       "post": "Silicon Labs and Antmicro enable virtual hardware to accelerate software development, network testing and AI agent workflows\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
       "url": "https://iot-now.com/2026/12/22/159871-silicon-labs-antmicro-virtual-hardware-renode/"
-    },
-    {
-      "title": "SnowX SnowPod – A desktop metal 3D printer with a 200W fiber laser and 30μm layer thickness (Crowdfunding)",
-      "source": "CNX Software",
-      "date": "2026-12-22",
-      "product": "WiFi Module",
-      "score": 85,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "WiFi",
-        "Smart Home",
-        "Wireless Module"
-      ],
-      "value": "Useful for turning current industry news into content about smart home devices, gateways, control panels, and Wi-Fi connected IoT products.",
-      "summary": "The SnowX SnowPod is a desktop metal 3D printer based on Selective Laser Melting (SLM), also known as Laser Powder Bed Fusion (LPBF), featuring a 200W fiber laser with a 40μm spot size, an 80 x 80 x 100 mm build volume, and support for printing with 316L and...",
-      "hook": "Wi-Fi modules are still evolving for real IoT deployment needs.",
-      "post": "SnowX SnowPod – A desktop metal 3D printer with a 200W fiber laser and 30μm layer thickness (Crowdfunding)\n\nThis is a useful signal for IoT brands and product teams watching WiFi Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/12/22/snowx-snowpod-a-desktop-metal-3d-printer-with-a-200w-fiber-laser-and-30%ce%bcm-layer-thickness/"
-    },
-    {
-      "title": "When 2 cores are faster than 4: LLM decoding on Raspberry Pi 5",
-      "source": "CNX Software",
-      "date": "2026-12-22",
-      "product": "WiFi Module",
-      "score": 80,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material",
-        "Carousel"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "WiFi",
-        "Smart Home",
-        "Wireless Module"
-      ],
-      "value": "Useful for turning current industry news into content about smart home devices, gateways, control panels, and Wi-Fi connected IoT products.",
-      "summary": "You’d think the more cores you use, the better the performance, and for a single-thread workload, the number of cores wouldn’t matter because it would run on one core. One exception is heterogeneous processors (e.g., Arm DynamIQ, Intel P-Core/E-Cores), where...",
-      "hook": "Wi-Fi modules are still evolving for real IoT deployment needs.",
-      "post": "When 2 cores are faster than 4: LLM decoding on Raspberry Pi 5\n\nThis is a useful signal for IoT brands and product teams watching WiFi Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/12/22/when-2-cores-are-faster-than-4-llm-decoding-on-raspberry-pi-5/"
-    },
-    {
-      "title": "Linux 7.4 release – Main changes, Arm, RISC-V, and MIPS architectures",
-      "source": "CNX Software",
-      "date": "2026-12-21",
-      "product": "BLE Module",
-      "score": 94,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "Linus Torvalds has just announced the release of Linux 7.4 on the Linux Kernel Mailing List (LKML). If history is any guide, it is likely to become the next LTS kernel. Released about two months ago, Linux 7.3 improved VRAM management for low-end GPUs,...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Linux 7.4 release – Main changes, Arm, RISC-V, and MIPS architectures\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/12/21/linux-7-4-release-main-changes-arm-risc-v-and-mips-architectures/"
-    },
-    {
-      "title": "reComputer J6015 – A compact NVIDIA Jetson Thor T5000 edge AI box for robotics and physical AI",
-      "source": "CNX Software",
-      "date": "2026-12-21",
-      "product": "Cellular IoT Module",
-      "score": 93,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "NB-IoT",
-        "Cat.1",
-        "Cellular IoT"
-      ],
-      "value": "Useful for turning current industry news into content about remote monitoring, logistics, global coverage, and wide-area connected devices.",
-      "summary": "Seeed Studio reComputer J6015 is a compact edge AI box powered by an NVIDIA Jetson Thor T5000 module delivering up to 2070 TFLOPS of computing power and designed for robotics applications. The embedded system is equipped with a 1 TB industrial-grade M.2 SSD,...",
-      "hook": "Wide-area IoT starts with the right connectivity choice.",
-      "post": "reComputer J6015 – A compact NVIDIA Jetson Thor T5000 edge AI box for robotics and physical AI\n\nThis is a useful signal for IoT brands and product teams watching Cellular IoT Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/12/21/recomputer-j6015-a-compact-nvidia-jetson-thor-t5000-edge-ai-box-for-robotics-and-physical-ai/"
-    },
-    {
-      "title": "Mini Pupper 4 – A 12-DoF robot dog with ESP32-S3, Arduino UNO Q, or Raspberry Pi 5 (Crowdfunding)",
-      "source": "CNX Software",
-      "date": "2026-12-21",
-      "product": "BLE Module",
-      "score": 88,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material",
-        "Short Video",
-        "Carousel"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook",
-        "TikTok",
-        "YouTube"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "MangDang’s Mini Pupper 4 is an open-source quadruped robot dog designed for robotics education, reinforcement learning (RL), and physical AI development. The robot is available in three configurations with either an ESP32-S3 board, an Arduino UNO Q, or a...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Mini Pupper 4 – A 12-DoF robot dog with ESP32-S3, Arduino UNO Q, or Raspberry Pi 5 (Crowdfunding)\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/12/21/mini-pupper-4-a-12-dof-robot-dog-with-esp32-s3-arduino-uno-q-or-raspberry-pi-5/"
-    },
-    {
-      "title": "Laservii M1s review – A 24W blue diode fully enclosed laser engraver with USB camera tested using Lightburn",
-      "source": "CNX Software",
-      "date": "2026-12-20",
-      "product": "BLE Module",
-      "score": 88,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "We’ve received the Laservii M1s fully enclosed 24W blue diode laser engraver and cutter for review. The machine features a CoreXY drive system with a maximum speed of 36,000 mm/min, along with a smoke extraction system and Safety Door Control that stops the...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "Laservii M1s review – A 24W blue diode fully enclosed laser engraver with USB camera tested using Lightburn\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/12/20/laservii-m1s-review-a-24w-blue-diode-fully-enclosed-laser-engraver-with-usb-camera-tested-using-lightburn/"
-    },
-    {
-      "title": "LILYGO T-CAN485 C5 – An ESP32-C5 board with CAN Bus, RS485, Ethernet, digital and analog inputs",
-      "source": "CNX Software",
-      "date": "2026-12-19",
-      "product": "BLE Module",
-      "score": 94,
-      "formats": [
-        "LinkedIn Post",
-        "Sales Material",
-        "Short Video",
-        "Carousel"
-      ],
-      "platforms": [
-        "LinkedIn",
-        "Facebook",
-        "TikTok",
-        "YouTube"
-      ],
-      "tags": [
-        "BLE",
-        "Bluetooth",
-        "Positioning"
-      ],
-      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
-      "summary": "LILYGO T-CAN485 C5 is an ESP32-C5 dual-band WiFi 6, BLE, and 802.15.4 board offering CAN Bus and RS485 interfaces, as well as 10/100 Mbps Ethernet through a W5500 SPI chip. The board is specifically based on an ESP32-C5-WROOM-1U module with 16MB flash, 8MB...",
-      "hook": "Bluetooth is moving beyond basic connectivity.",
-      "post": "LILYGO T-CAN485 C5 – An ESP32-C5 board with CAN Bus, RS485, Ethernet, digital and analog inputs\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: CNX Software",
-      "url": "https://www.cnx-software.com/2026/12/19/lilygo-t-can485-c5-an-esp32-c5-board-with-can-bus-rs485-ethernet-digital-and-analog-inputs/"
     },
     {
       "title": "Nordic nRF93M1 and nRF91M1 smart modem modules now in mass production",
@@ -641,6 +316,110 @@
       "hook": "Bluetooth is moving beyond basic connectivity.",
       "post": "Physical AI is the next wave of IoT – now the network is part of the machine\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
       "url": "https://iot-now.com/2026/12/14/159787-physical-ai-is-the-next-wave-of-iot-now-the-network-is-part-of-the-machine/"
+    },
+    {
+      "title": "Non-Terrestrial Networks (NTN): the new enabler for narrowband IoT",
+      "source": "IoT Now",
+      "date": "2026-12-14",
+      "product": "BLE Module",
+      "score": 80,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "At the end of 2025, only 0.3% of public network IoT connections ran over satellite. OPEN PDF IN BROWSER The demand was there. Satellite stayed niche because of cost and … Continued The post Non-Terrestrial Networks (NTN): the new enabler for narrowband IoT...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Non-Terrestrial Networks (NTN): the new enabler for narrowband IoT\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
+      "url": "https://iot-now.com/2026/12/14/159768-non-terrestrial-networks-ntn-the-new-enabler-for-narrowband-iot/"
+    },
+    {
+      "title": "Flolive launches A Network Beyond: A new brand built for Physical AI",
+      "source": "IoT Now",
+      "date": "2026-12-11",
+      "product": "BLE Module",
+      "score": 94,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "Flolive launches A Network Beyond, a new brand and AI-ready website built around the shift from IoT devices that report to Physical AI machines that decide. The post Flolive launches A Network Beyond: A new brand built for Physical AI appeared first on IoT...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Flolive launches A Network Beyond: A new brand built for Physical AI\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
+      "url": "https://iot-now.com/2026/12/11/159756-flolive-a-network-beyond-physical-ai/"
+    },
+    {
+      "title": "Viasat awarded up to $2.6 billion Equatys prime technology contract",
+      "source": "IoT Now",
+      "date": "2026-12-10",
+      "product": "BLE Module",
+      "score": 88,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "tags": [
+        "BLE",
+        "Bluetooth",
+        "Positioning"
+      ],
+      "value": "Useful for turning current industry news into content about proximity, access control, indoor positioning, beacons, and compact connected devices.",
+      "summary": "Viasat is awarded an up to $2.6bn prime technology contract to build Equatys' 160-satellite LEO constellation for global direct-to-device and MSS services. The post Viasat awarded up to $2.6 billion Equatys prime technology contract appeared first on IoT Now...",
+      "hook": "Bluetooth is moving beyond basic connectivity.",
+      "post": "Viasat awarded up to $2.6 billion Equatys prime technology contract\n\nThis is a useful signal for IoT brands and product teams watching BLE Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
+      "url": "https://iot-now.com/2026/12/10/159746-viasat-equatys-prime-technology-contract-2-6-billion/"
+    },
+    {
+      "title": "New LoRaWAN gateway certification programme to promote greater trust across the IoT ecosystem",
+      "source": "IoT Now",
+      "date": "2026-12-09",
+      "product": "LoRa Module",
+      "score": 94,
+      "formats": [
+        "LinkedIn Post",
+        "Sales Material",
+        "Short Video",
+        "Carousel"
+      ],
+      "platforms": [
+        "LinkedIn",
+        "Facebook",
+        "TikTok",
+        "YouTube"
+      ],
+      "tags": [
+        "LoRa",
+        "LPWAN",
+        "Smart City"
+      ],
+      "value": "Useful for turning current industry news into content about smart city, utility metering, asset tracking, and low-power wide-area IoT scenarios.",
+      "summary": "The LoRa Alliance launches its LoRaWAN Gateway Certification Program, giving manufacturers independently verified RF performance data to build trust. The post New LoRaWAN gateway certification programme to promote greater trust across the IoT ecosystem...",
+      "hook": "Some IoT projects need years of battery life, not more bandwidth.",
+      "post": "New LoRaWAN gateway certification programme to promote greater trust across the IoT ecosystem\n\nThis is a useful signal for IoT brands and product teams watching LoRa Module opportunities.\n\nFor overseas social content, the story can focus on customer use cases, deployment value, and how module selection affects real product development.\n\nSource: IoT Now",
+      "url": "https://iot-now.com/2026/12/09/159733-lorawan-gateway-certification-programme-lora-alliance/"
     }
   ]
 }
